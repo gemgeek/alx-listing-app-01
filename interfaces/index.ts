@@ -1,22 +1,24 @@
-export interface AddressProps {
-  state: string;
+export interface Address {
+  street: string;
   city: string;
   country: string;
 }
 
-export interface OffersProps {
-  bed: string;
-  shower: string;
-  occupants: string;
+export interface Review {
+  avatar: string;
+  name: string;
+  rating: number;
+  comment: string;
 }
 
 export interface PropertyProps {
   name: string;
-  address: AddressProps;
   rating: number;
-  category: string[];
-  price: number;
-  offers: OffersProps;
+  address: Address;
   image: string;
-  discount: string;
+  images: string[];
+  description: string;
+  category: string[]; // For amenities
+  price: number;
+  reviews: Review[];
 }
